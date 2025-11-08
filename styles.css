@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.main {
+  width: 1440px;
+  max-height: 100vh;
+  top: 64px;
+  opacity: 1;
+  background-color: #ffffff;
+}
+.image-section {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  img {
+    width: 64px;
+    height: 64px;
+    opacity: 1;
+    margin-right: -10px;
+  }
+}
+
+.hero-section {
+  margin-left: 155px;
+  gap: 10px;
+}
+.container {
+  width: 874px;
+  height: 417px;
+  opacity: 1;
+  gap: 12px;
+
+  p {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 37px;
+    letter-spacing: -0.35px;
+  }
+  h4 {
+    font-weight: 600;
+    font-size: 60px;
+    line-height: 70px;
+    letter-spacing: -0.7px;
+  }
+  img {
+    margin-top: 30px;
+    width: 208px;
+    height: 48px;
+    opacity: 1;
+    gap: 32px;
+  }
+}
+
+.kart {
+  width: 1200px;
+  margin-top: 122px;
+  margin-left: 165px;
+  opacity: 1;
+  gap: 40px;
+}
+.cart-border {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 24px;
+}
+.kart-baslik {
+  width: 233px;
+  height: 37px;
+  opacity: 1;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 37px;
+  letter-spacing: -0.35px;
+}
+.kart-detay {
+  margin-top: 32px;
+  width: 1110;
+  height: 2359;
+  opacity: 1;
+  gap: 80px;
+}
+.kart-resim {
+  border-radius: 10px;
+  padding: 20px;
+}
+.kart-yazi {
+  padding-left: 20px;
+  width: 1062px;
+  height: 193px;
+  opacity: 1;
+  gap: 64px;
+  padding-right: 393px;
+  h3 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 37px;
+    letter-spacing: -0.35px;
+    margin-bottom: 14px;
+  }
+  p {
+    font-family: Open Sans;
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: 0px;
+  }
+}
+.kart-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding-left: 20px;
+  a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    color: #212121;
+  }
+}
+
+.footer {
+  width: 1440px;
+  height: 609px;
+  opacity: 1;
+  margin-top: 255px;
+  max-width: 655px;
+}
+.footer-alani {
+  h3 {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0px;
+  }
+  p {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -0.4px;
+  }
+}
+
+.copyright {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
